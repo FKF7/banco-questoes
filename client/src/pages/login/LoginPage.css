@@ -1,0 +1,104 @@
+.login-page {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: var(--color-bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.login-eyebrow {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.login-card h1 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.login-description {
+  margin: 14px 0 32px;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--color-heading);
+  font-weight: 600;
+  text-align: left;
+}
+
+.login-form input {
+  height: 46px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  padding: 0 14px;
+  background: var(--color-surface-soft);
+  color: var(--color-heading);
+}
+
+.login-form input:focus {
+  outline: 3px solid var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.login-form button {
+  height: 48px;
+  margin-top: 8px;
+  border: none;
+  border-radius: var(--radius-control);
+  background: var(--color-primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-form button:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.login-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.login-error {
+  color: var(--color-danger);
+  font-size: 0.95rem;
+}
+
+.login-register-text {
+  margin-top: 22px;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.login-register-text a {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-register-text a:hover {
+  text-decoration: underline;
+}

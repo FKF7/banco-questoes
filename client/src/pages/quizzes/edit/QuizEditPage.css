@@ -1,0 +1,44 @@
+.quiz-edit-page {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: start center;
+  padding: 32px;
+  background: var(--color-bg);
+}
+
+.quiz-edit-card {
+  width: 100%;
+  max-width: 900px;
+  padding: 36px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.quiz-edit-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.quiz-edit-eyebrow {
+  margin: 0 0 6px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.quiz-edit-card h1 {
+  margin: 0;
+  color: var(--color-heading);
+}
+
+.quiz-edit-message,
+.quiz-edit-error {
+  padding: 32px;
+}
+
+.quiz-edit-error {
+  color: var(--color-danger);
+}

@@ -1,0 +1,191 @@
+.register-page {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: var(--color-bg);
+}
+
+.register-card {
+  width: 100%;
+  max-width: 720px;
+  padding: 36px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.register-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.register-eyebrow {
+  margin: 0 0 6px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.register-card h1 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+.register-section {
+  display: grid;
+  gap: 16px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-border);
+}
+
+.register-section:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.register-card h2 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 1.15rem;
+}
+
+.register-form {
+  display: grid;
+  gap: 24px;
+}
+
+.register-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.register-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--color-heading);
+  font-weight: 600;
+  text-align: left;
+}
+
+.register-form input,
+.register-form select {
+  height: 46px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  padding: 0 14px;
+  background: var(--color-surface-soft);
+  color: var(--color-heading);
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  outline: 3px solid var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.register-role-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface-soft);
+}
+
+.register-role-switch button {
+  height: 42px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-muted);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-role-switch button.active {
+  background: var(--color-primary);
+  color: white;
+}
+
+.discipline-fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  padding: 16px;
+  text-align: left;
+}
+
+.discipline-fieldset legend {
+  padding: 0 8px;
+  color: var(--color-heading);
+  font-weight: 700;
+}
+
+.discipline-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.discipline-option {
+  display: flex !important;
+  grid-template-columns: unset !important;
+  align-items: center;
+  gap: 8px !important;
+  color: var(--color-text) !important;
+  font-weight: 500 !important;
+}
+
+.discipline-option input {
+  width: 16px;
+  height: 16px;
+}
+
+.register-error {
+  color: var(--color-danger);
+  font-size: 0.95rem;
+}
+
+.register-success {
+  color: var(--color-success);
+  font-size: 0.95rem;
+}
+
+.register-form > button[type="submit"] {
+  height: 48px;
+  border: none;
+  border-radius: var(--radius-control);
+  background: var(--color-primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-form > button[type="submit"]:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.register-form > button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .register-card {
+    padding: 28px;
+  }
+
+  .register-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-list {
+    grid-template-columns: 1fr;
+  }
+}

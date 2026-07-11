@@ -1,0 +1,35 @@
+.question-create-page {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: start center;
+  padding: 32px;
+  background: var(--color-bg);
+}
+
+.question-create-card {
+  width: 100%;
+  max-width: 1000px;
+  padding: 36px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.question-create-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.question-create-eyebrow {
+  margin: 0 0 6px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.question-create-card h1 {
+  margin: 0;
+  color: var(--color-heading);
+}

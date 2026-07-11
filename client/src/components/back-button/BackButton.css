@@ -1,0 +1,39 @@
+.back-button {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #343a4d;
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.back-button:hover {
+  border-color: #6c8cff;
+  transform: translateX(-2px);
+}
+
+.back-button:active {
+  transform: translateX(-1px) scale(0.96);
+}
+
+.back-button:focus-visible {
+  outline: 2px solid #6c8cff;
+  outline-offset: 3px;
+}
+
+.back-button-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  pointer-events: none;
+}

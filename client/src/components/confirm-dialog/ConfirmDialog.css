@@ -1,0 +1,77 @@
+.confirm-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+
+  display: grid;
+  place-items: center;
+
+  padding: 24px;
+  background: rgb(15 23 42 / 45%);
+}
+
+.confirm-dialog {
+  width: 100%;
+  max-width: 440px;
+
+  padding: 26px;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.confirm-dialog h2 {
+  margin: 0 0 12px;
+  color: var(--color-heading);
+  font-size: 1.3rem;
+}
+
+.confirm-dialog p {
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.55;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.confirm-dialog-actions button {
+  min-height: 44px;
+  padding: 0 18px;
+
+  border-radius: var(--radius-control);
+
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.confirm-dialog-cancel {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-soft);
+  color: var(--color-heading);
+}
+
+.confirm-dialog-confirm {
+  border: none;
+  background: var(--color-primary);
+  color: white;
+}
+
+.confirm-dialog-confirm:hover {
+  background: var(--color-primary-hover);
+}
+
+.confirm-dialog-confirm.danger {
+  background: var(--color-danger);
+}
+
+.confirm-dialog-confirm.danger:hover {
+  background: #b91c1c;
+}

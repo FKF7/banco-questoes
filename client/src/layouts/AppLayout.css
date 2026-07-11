@@ -1,0 +1,10 @@
+.app-layout {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.app-content {
+  min-height: calc(100vh - 64px);
+  background: var(--color-bg);
+}

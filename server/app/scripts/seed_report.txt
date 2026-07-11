@@ -1,0 +1,20 @@
+Questorage Seed Report
+=======================
+
+Senha padrão de todos os usuários: 123456
+
+Alunos
+------
+Aluno Teste 1 | aluno1@gmail.com | senha: 123456
+Aluno Teste 2 | aluno2@gmail.com | senha: 123456
+
+Professores
+-----------
+Professor Sem Questões | prof.empty@gmail.com | senha: 123456 | questões: 0 | disciplinas: 1
+Professor Física | prof.fisica@gmail.com | senha: 123456 | questões: 5 | disciplinas: 2
+Professora História | prof.historia@gmail.com | senha: 123456 | questões: 8 | disciplinas: 5
+Professora Biologia | prof.biologia@gmail.com | senha: 123456 | questões: 12 | disciplinas: 4
+Professor Português | prof.portugues@gmail.com | senha: 123456 | questões: 18 | disciplinas: 7
+Professor Geral | prof.geral@gmail.com | senha: 123456 | questões: 20 | disciplinas: 1, 2, 3
+
+Total de questões criadas: 63
