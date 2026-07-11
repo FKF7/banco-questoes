@@ -1,1 +1,0 @@
-Enum para Dificuldade (backend e frontend), e tipo que limite de 1 a 5

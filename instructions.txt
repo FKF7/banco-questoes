@@ -1,0 +1,135 @@
+QUESTORAGE — INSTALAÇÃO E EXECUÇÃO
+==================================
+
+Pré-requisitos
+--------------
+- Python 3.12 ou superior
+- Node.js e npm
+- Git
+
+
+1. Clonar o repositório
+-----------------------
+
+git clone https://github.com/FKF7/banco-questoes.git
+cd banco-questoes
+
+
+2. Configurar o backend
+-----------------------
+
+Entre na pasta do servidor:
+
+cd server
+
+Crie o ambiente virtual:
+
+python -m venv .venv
+
+Ative o ambiente virtual:
+
+Linux/macOS:
+source .venv/bin/activate
+
+Windows PowerShell:
+.venv\Scripts\Activate.ps1
+
+Windows Prompt de Comando:
+.venv\Scripts\activate
+
+Instale as dependências:
+
+pip install -r requirements.txt
+
+
+3. Criar e preencher o banco de dados
+-------------------------------------
+
+Com o ambiente virtual ativo e dentro da pasta server, execute:
+
+python -m app.scripts.seed
+
+O script cria as tabelas do banco SQLite e adiciona usuários,
+professores, alunos e questões para teste.
+
+Todos os usuários criados pelo script possuem a senha:
+
+123456
+
+Alguns logins disponíveis:
+
+Professor:
+prof.geral@gmail.com
+
+Aluno:
+aluno1@gmail.com
+
+A lista completa dos usuários gerados será salva em:
+
+app/scripts/seed_report.txt
+
+
+4. Executar o backend
+---------------------
+
+Ainda dentro da pasta server, execute:
+
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+A API estará disponível em:
+
+http://localhost:8000
+
+A documentação interativa (swagger) estará disponível em:
+
+http://localhost:8000/docs
+
+
+5. Configurar e executar o frontend
+-----------------------------------
+
+Abra outro terminal e, a partir da raiz do projeto, entre na pasta client:
+
+cd client
+
+Instale as dependências:
+
+npm install
+
+Execute o frontend:
+
+npm run dev
+
+A aplicação estará disponível normalmente em:
+
+http://localhost:5173
+
+
+6. Executar a aplicação
+-----------------------
+
+Para utilizar o Questorage, mantenha os dois processos em execução:
+
+- Backend na porta 8000
+- Frontend na porta 5173
+
+Depois, acesse:
+
+http://localhost:5173
+
+
+7. Reiniciar o banco de dados (caso necessário ou desejável)
+-----------------------------
+
+Para apagar o banco SQLite e recriar os dados de teste, dentro da
+pasta server execute:
+
+Linux/macOS:
+rm app.db
+python -m app.scripts.seed
+
+Windows PowerShell:
+Remove-Item app.db
+python -m app.scripts.seed
+
+ATENÇÃO: esse procedimento apaga todos os dados existentes no banco.

@@ -111,6 +111,7 @@ export default function QuestionCreatePage() {
         }),
       });
 
+      allowNavigation();
       navigate(`/questions/${createdQuestion.id}`);
     } catch (err) {
       setError(
